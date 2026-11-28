@@ -3,3 +3,5 @@ pnpm-lock.yaml
 yarn.lock
 src/server/rpc/generated
 src/routeTree.gen.ts
+case-studies/**/results.json
+case-studies/**/results.md
