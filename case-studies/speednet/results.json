@@ -1,0 +1,236 @@
+{
+	"account": "a fresh account",
+	"ranAt": "2026-11-16",
+	"drawn": {
+		"tables": 12,
+		"columns": 64,
+		"relationships": 11,
+		"diagnostics": [
+			"SF-REL-CARDINALITY",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING"
+		]
+	},
+	"generated": {
+		"lines": 156,
+		"diagnostics": [
+			"SF-REL-CARDINALITY",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING"
+		],
+		"postgres": "accepted: 12 tables, 11 foreign keys"
+	},
+	"referenceOnPostgres": "not run: no reference yet",
+	"roundTrip": {
+		"equal": true,
+		"counts": [
+			{
+				"category": "tables",
+				"matched": 12,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "columns",
+				"matched": 64,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "keys",
+				"matched": 12,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "foreign keys",
+				"matched": 11,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "relationships",
+				"matched": 11,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "descriptions",
+				"matched": 0,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "positions",
+				"matched": 12,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			}
+		],
+		"differences": []
+	},
+	"seeded": [
+		{
+			"defect": "organization loses its primary key",
+			"expected": "SF-KEY-MISSING",
+			"codes": [
+				"SF-KEY-MISSING",
+				"SF-REL-CARDINALITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "customer_request.status_id points at a table that is not there",
+			"expected": "SF-FK-INVALID",
+			"codes": [
+				"SF-FK-INVALID",
+				"SF-REL-NO-FK",
+				"SF-REL-CARDINALITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "customer_request.status_id becomes varchar while status.id stays integer",
+			"expected": "SF-TYPE-MISMATCH",
+			"codes": [
+				"SF-TYPE-MISMATCH",
+				"SF-REL-CARDINALITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "organization gets a second column named name",
+			"expected": "SF-DUP-ATTRIBUTE",
+			"codes": [
+				"SF-DUP-ATTRIBUTE",
+				"SF-REL-CARDINALITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "a second table named status",
+			"expected": "SF-DUP-ENTITY",
+			"codes": [
+				"SF-DUP-ENTITY",
+				"SF-REL-CARDINALITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "customer_request.status_id points at status.name, which is no key",
+			"expected": "SF-FK-NOT-A-KEY",
+			"codes": [
+				"SF-FK-NOT-A-KEY",
+				"SF-TYPE-MISMATCH",
+				"SF-REL-NO-FK",
+				"SF-REL-CARDINALITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "a line from request_type to status with no foreign key under it",
+			"expected": "SF-REL-NO-FK",
+			"codes": [
+				"SF-REL-CARDINALITY",
+				"SF-REL-NO-FK",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "status loses its name",
+			"expected": "SF-NAME-EMPTY",
+			"codes": [
+				"refused: failed payload validation"
+			],
+			"detected": false
+		},
+		{
+			"defect": "user gains a required last_request_id pointing back at customer_request",
+			"expected": "SF-DEP-CYCLE",
+			"codes": [
+				"SF-REL-CARDINALITY",
+				"SF-DEP-CYCLE",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "organization.name loses its type",
+			"expected": "SF-ATTR-UNTYPED",
+			"codes": [
+				"refused: failed payload validation"
+			],
+			"detected": false
+		}
+	]
+}
