@@ -78,11 +78,10 @@ So both folders have to be on the same computer. Start the backend first by foll
 
 ## Test it
 
-These three need no backend.
+These two need no backend.
 
 ```
 npm test
-npm run lint
 npm run typecheck
 ```
 
