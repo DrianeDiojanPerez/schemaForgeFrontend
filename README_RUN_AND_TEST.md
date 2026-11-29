@@ -12,6 +12,13 @@ The whole system is already running at https://schemaforge-app.fly.dev. Open it 
 
 Follow the steps below only if you want to run the code on your own computer.
 
+## The code on GitHub
+
+Both parts are on GitHub if you want to read the code there.
+
+- Frontend: https://github.com/DrianeDiojanPerez/schemaForgeFrontend
+- Backend: https://github.com/DrianeDiojanPerez/schemaForgeBackend
+
 ## The backend must be running first
 
 SchemaForge has two parts, in two folders.
