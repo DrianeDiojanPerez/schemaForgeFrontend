@@ -17,3 +17,8 @@ todos.json
 
 # sqlite session artifact
 /:memory:.ses
+
+# course reports and slides
+/SchemaForge_*
+.~lock.*#
+/schemaforge-walkthrough.mp4
