@@ -1,0 +1,999 @@
+{
+  "schemaforge": 1,
+  "name": "Online Service Form",
+  "description": "",
+  "entities": [
+    {
+      "id": "table-adbe3e49",
+      "name": "customer_request",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-3b517c24",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-e39aeb28",
+          "name": "request_type_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-eb0b94c4",
+            "attributeId": "col-cf429058"
+          }
+        },
+        {
+          "id": "col-5d7ea6b9",
+          "name": "customer_type",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-1f1be75b",
+            "attributeId": "col-44f8b977"
+          }
+        },
+        {
+          "id": "col-60aaf5cc",
+          "name": "cust_ref_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-087759ce",
+            "attributeId": "col-79a6f3ca"
+          }
+        },
+        {
+          "id": "col-62c69bfe",
+          "name": "order_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-e7e3b730",
+            "attributeId": "col-7f99764b"
+          }
+        },
+        {
+          "id": "col-97d772e1",
+          "name": "data",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_JSON"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-dd7bba5d",
+          "name": "status_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-c345794e",
+            "attributeId": "col-65d13c16"
+          }
+        },
+        {
+          "id": "col-349c03c1",
+          "name": "self_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_BOOLEAN"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-5f79884d",
+          "name": "warehouse_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-8c67be37",
+          "name": "created_by",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-f1b61336",
+            "attributeId": "col-9ab626f9"
+          }
+        },
+        {
+          "id": "col-4e049225",
+          "name": "created_on",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TIMESTAMP"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 825.8244503224398,
+        "y": 524.5
+      }
+    },
+    {
+      "id": "table-1f1be75b",
+      "name": "customer_type",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-44f8b977",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-e9fc9f76",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 1103.1548751298585,
+        "y": 432.21532898912193
+      }
+    },
+    {
+      "id": "table-e7e3b730",
+      "name": "dedint_workorder",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-7f99764b",
+          "name": "ordernum",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-0c35e312",
+          "name": "action",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-e1394aea",
+          "name": "......",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 1101.708753838794,
+        "y": 656.2111462334732
+      }
+    },
+    {
+      "id": "table-c345794e",
+      "name": "status",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-65d13c16",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-6cf725e3",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 1101.8840512296877,
+        "y": 802.3670762920941
+      }
+    },
+    {
+      "id": "table-087759ce",
+      "name": "organization",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-79a6f3ca",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-18aa9544",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-d1ccc9c4",
+          "name": "registration_certificate",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-3f47a88e",
+          "name": "tin_number",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-b2b56fd0",
+          "name": "contact_number",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-f7fa7b54",
+          "name": "alt_contact_number",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-58a3bcfa",
+          "name": "email",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-11fe8842",
+          "name": "alt_email",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-6134889e",
+          "name": "contact_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-e73849c1",
+          "name": "alt_contact_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 1308.32299547075,
+        "y": 519.2449182149537
+      }
+    },
+    {
+      "id": "table-92a577e6",
+      "name": "branch",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-9dc76f81",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true,
+          "foreignKey": {
+            "entityId": "table-087759ce",
+            "attributeId": "col-79a6f3ca"
+          }
+        },
+        {
+          "id": "col-05b98bc3",
+          "name": "organization_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-1fe234cf",
+          "name": "contact_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-cc3a7cc6",
+          "name": "contact_number",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-20bb56ad",
+          "name": "email",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-3a7ade32",
+          "name": "address",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-76706769",
+          "name": "ctv",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-a60dbe09",
+            "attributeId": "col-5cb40604"
+          }
+        }
+      ],
+      "position": {
+        "x": 1334.3850491149665,
+        "y": 805.2650093825538
+      }
+    },
+    {
+      "id": "table-f1b61336",
+      "name": "user",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-9ab626f9",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-8d1d9224",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-40ba93c1",
+          "name": "....",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 845.7462897450051,
+        "y": 849.3830258507405
+      }
+    },
+    {
+      "id": "table-a60dbe09",
+      "name": "fw_city_town_village",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-5cb40604",
+          "name": "district_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-7b346ace",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-6ef50cf0",
+          "name": "....",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 845.9801268965994,
+        "y": 983.3166223353544
+      }
+    },
+    {
+      "id": "table-5c5f0be7",
+      "name": "identification_type",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-8c8da748",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-89c723f5",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 548.3677439913307,
+        "y": 1113.679389908912
+      }
+    },
+    {
+      "id": "table-0ff210bf",
+      "name": "person",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-e8e14665",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_UUID"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-8d4c3b96",
+          "name": "cust_id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": false,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-40fa0b21",
+            "attributeId": "col-d729eef4"
+          }
+        },
+        {
+          "id": "col-d12d9343",
+          "name": "first_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-22047cb2",
+          "name": "middle_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": false,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-e4fe876c",
+          "name": "last_name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-26ea536b",
+          "name": "gender",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-c7b233e1",
+          "name": "dob",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_DATE"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-ee270bee",
+          "name": "contact_number",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-5b26b21a",
+          "name": "email",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-2fa10f73",
+          "name": "address",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-67e480f7",
+          "name": "ctv",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-a60dbe09",
+            "attributeId": "col-5cb40604"
+          }
+        },
+        {
+          "id": "col-a969bfc5",
+          "name": "id_value",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-d8e46aa1",
+          "name": "id_type",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false,
+          "foreignKey": {
+            "entityId": "table-5c5f0be7",
+            "attributeId": "col-8c8da748"
+          }
+        },
+        {
+          "id": "col-c8edb0ea",
+          "name": "proof_address",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-c9657ad0",
+          "name": "id_card",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-b9974a90",
+          "name": "signature",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 418.21974741018647,
+        "y": 665.0495949347867
+      }
+    },
+    {
+      "id": "table-40fa0b21",
+      "name": "customers",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-d729eef4",
+          "name": "ordernum",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_VARCHAR"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-18d7d2b7",
+          "name": "action",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        },
+        {
+          "id": "col-329abf12",
+          "name": "....",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 345.5453046347393,
+        "y": 527.9038549209835
+      }
+    },
+    {
+      "id": "table-eb0b94c4",
+      "name": "request_type",
+      "description": "",
+      "attributes": [
+        {
+          "id": "col-cf429058",
+          "name": "id",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_INTEGER"
+          },
+          "nullable": false,
+          "primaryKey": true,
+          "unique": true
+        },
+        {
+          "id": "col-b0e4ffad",
+          "name": "name",
+          "description": "",
+          "dataType": {
+            "kind": "DATA_TYPE_KIND_TEXT"
+          },
+          "nullable": true,
+          "primaryKey": false,
+          "unique": false
+        }
+      ],
+      "position": {
+        "x": 563.7352813957109,
+        "y": 434.03714159387744
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "etable-1f1be75b-table-adbe3e49-1794586413115",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-1f1be75b",
+      "fromAttributeId": "col-44f8b977",
+      "toEntityId": "table-adbe3e49",
+      "toAttributeId": "col-5d7ea6b9",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-e7e3b730-table-adbe3e49-1794586519792",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-e7e3b730",
+      "fromAttributeId": "col-7f99764b",
+      "toEntityId": "table-adbe3e49",
+      "toAttributeId": "col-62c69bfe",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-c345794e-table-adbe3e49-1794586549727",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-c345794e",
+      "fromAttributeId": "col-65d13c16",
+      "toEntityId": "table-adbe3e49",
+      "toAttributeId": "col-dd7bba5d",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-087759ce-table-92a577e6-1794586753393",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-087759ce",
+      "fromAttributeId": "col-79a6f3ca",
+      "toEntityId": "table-92a577e6",
+      "toAttributeId": "col-9dc76f81",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-087759ce-table-adbe3e49-1794586779097",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-087759ce",
+      "fromAttributeId": "col-79a6f3ca",
+      "toEntityId": "table-adbe3e49",
+      "toAttributeId": "col-60aaf5cc",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-a60dbe09-table-92a577e6-1794586891216",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-a60dbe09",
+      "fromAttributeId": "col-5cb40604",
+      "toEntityId": "table-92a577e6",
+      "toAttributeId": "col-76706769",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-5c5f0be7-table-0ff210bf-1794587163106",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-5c5f0be7",
+      "fromAttributeId": "col-8c8da748",
+      "toEntityId": "table-0ff210bf",
+      "toAttributeId": "col-d8e46aa1",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-a60dbe09-table-0ff210bf-1794587173821",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-a60dbe09",
+      "fromAttributeId": "col-5cb40604",
+      "toEntityId": "table-0ff210bf",
+      "toAttributeId": "col-67e480f7",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-eb0b94c4-table-adbe3e49-1794587215093",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-eb0b94c4",
+      "fromAttributeId": "col-cf429058",
+      "toEntityId": "table-adbe3e49",
+      "toAttributeId": "col-e39aeb28",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-40fa0b21-table-0ff210bf-1794587257308",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-40fa0b21",
+      "fromAttributeId": "col-d729eef4",
+      "toEntityId": "table-0ff210bf",
+      "toAttributeId": "col-8d4c3b96",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    },
+    {
+      "id": "etable-f1b61336-table-adbe3e49-1794590819266",
+      "name": "",
+      "description": "",
+      "fromEntityId": "table-f1b61336",
+      "fromAttributeId": "col-9ab626f9",
+      "toEntityId": "table-adbe3e49",
+      "toAttributeId": "col-8c67be37",
+      "cardinality": "CARDINALITY_ONE_TO_MANY"
+    }
+  ]
+}
