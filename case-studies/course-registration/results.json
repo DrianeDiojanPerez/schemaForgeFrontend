@@ -1,0 +1,300 @@
+{
+	"account": "a fresh account",
+	"ranAt": "2026-11-16",
+	"drawn": {
+		"tables": 9,
+		"columns": 42,
+		"relationships": 10,
+		"diagnostics": [
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING"
+		]
+	},
+	"generated": {
+		"lines": 119,
+		"diagnostics": [
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING",
+			"SF-DOC-MISSING"
+		],
+		"postgres": "accepted: 9 tables, 10 foreign keys"
+	},
+	"referenceOnPostgres": "accepted: 9 tables, 10 foreign keys",
+	"reader": {
+		"skipped": [
+			"`terms` kept, without a check constraint",
+			"`courses` kept, without a unique constraint across several columns",
+			"`prerequisites` kept, without a check constraint",
+			"`rooms` kept, without a unique constraint across several columns",
+			"`sections` kept, without a unique constraint across several columns",
+			"`enrollments` kept, without a unique constraint across several columns"
+		],
+		"tables": 9,
+		"columns": 42,
+		"relationships": 10
+	},
+	"againstReference": {
+		"equal": true,
+		"counts": [
+			{
+				"category": "tables",
+				"matched": 9,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "columns",
+				"matched": 42,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "keys",
+				"matched": 15,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "foreign keys",
+				"matched": 10,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "relationships",
+				"matched": 10,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "descriptions",
+				"matched": 2,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "positions",
+				"matched": 0,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			}
+		],
+		"differences": []
+	},
+	"roundTrip": {
+		"equal": true,
+		"counts": [
+			{
+				"category": "tables",
+				"matched": 9,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "columns",
+				"matched": 42,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "keys",
+				"matched": 15,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "foreign keys",
+				"matched": 10,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "relationships",
+				"matched": 10,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "descriptions",
+				"matched": 2,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			},
+			{
+				"category": "positions",
+				"matched": 9,
+				"missing": 0,
+				"extra": 0,
+				"changed": 0,
+				"precision": 1,
+				"recall": 1
+			}
+		],
+		"differences": []
+	},
+	"seeded": [
+		{
+			"defect": "students loses its primary key",
+			"expected": "SF-KEY-MISSING",
+			"codes": [
+				"SF-KEY-MISSING",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "sections.course_id points at a table that is not there",
+			"expected": "SF-FK-INVALID",
+			"codes": [
+				"SF-FK-INVALID",
+				"SF-REL-NO-FK",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "enrollments.student_id becomes varchar while students.id stays integer",
+			"expected": "SF-TYPE-MISMATCH",
+			"codes": [
+				"SF-TYPE-MISMATCH",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "courses gets a second column named title",
+			"expected": "SF-DUP-ATTRIBUTE",
+			"codes": [
+				"SF-DUP-ATTRIBUTE",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "a second table named rooms",
+			"expected": "SF-DUP-ENTITY",
+			"codes": [
+				"SF-DUP-ENTITY",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "instructors.department_id points at departments.name, which is no key",
+			"expected": "SF-FK-NOT-A-KEY",
+			"codes": [
+				"SF-FK-NOT-A-KEY",
+				"SF-TYPE-MISMATCH",
+				"SF-REL-NO-FK",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "a line from rooms to terms with no foreign key under it",
+			"expected": "SF-REL-NO-FK",
+			"codes": [
+				"SF-REL-NO-FK",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "terms loses its name",
+			"expected": "SF-NAME-EMPTY",
+			"codes": [
+				"refused: failed payload validation"
+			],
+			"detected": false
+		},
+		{
+			"defect": "departments gains a required head_id pointing back at instructors",
+			"expected": "SF-DEP-CYCLE",
+			"codes": [
+				"SF-DEP-CYCLE",
+				"SF-DOC-MISSING"
+			],
+			"detected": true
+		},
+		{
+			"defect": "courses.title loses its type",
+			"expected": "SF-ATTR-UNTYPED",
+			"codes": [
+				"refused: failed payload validation"
+			],
+			"detected": false
+		}
+	]
+}
