@@ -43,3 +43,42 @@ npm run typecheck
 - [Deploying](docs/deploy.md): Fly.io and the Docker image
 - [Where things live](docs/layout.md)
 - [Troubleshooting](docs/troubleshooting.md)
+
+## Run on Windows (VS Code)
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) LTS (includes npm). Check with `node -v`
+- [Git](https://git-scm.com/download/win)
+- [VS Code](https://code.visualstudio.com/)
+- The backend running (see the backend README): http://localhost:3000
+
+### Steps
+1. Clone and open the project:
+   ```powershell
+   git clone https://github.com/DrianeDiojanPerez/schemaForgeFrontend
+   code schemaForgeFrontend
+   ```
+2. Open the terminal in VS Code (**Ctrl + `**) and install dependencies:
+   ```powershell
+   npm install
+   ```
+3. If there is a `.env.example`, copy it:
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+   Set the API URL to `http://localhost:3000`.
+4. Start the app:
+   ```powershell
+   npm run dev
+   ```
+5. Open the address shown in the terminal (usually http://localhost:5173).
+
+### Run the tests
+```powershell
+npm test
+```
+
+### Troubleshooting
+- **`npm` not recognised:** reinstall Node.js and reopen VS Code.
+- **Cannot reach the API:** make sure the backend is running and the URL in `.env` is correct.
+- **PowerShell blocks scripts:** run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
